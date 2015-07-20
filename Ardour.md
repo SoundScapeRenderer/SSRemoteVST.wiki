@@ -55,3 +55,40 @@ Now Refresh the list and the VST should appear in the list
 Select it -> Add -> Insert Plugin(s)
 
 That should do the trick!
+
+## Development 
+
+### Start Ardour in console Shell-Script
+
+#### Export Environment Variable
+
+To start Ardour in a separate console you may first export the following environment variable:
+```bash
+export ARDOUR=/path/to/ardour_folder
+```
+
+#### Shell Script
+
+Now the following script should execute Ardour in a new console (I chose ```gnome-terminal``` to be the executing terminal, feel free to choose another):
+
+```bash
+#!/bin/sh
+
+# starts ardour in a new gnome-terminal
+gnome-terminal -e $ARDOUR/gtk2_ardour/./ardev
+```
+
+#### Desktop Entry
+
+I am also using the following ```.desktop``` entry file to simply execute the shell from the Gnome GUI:
+
+```bash
+[Desktop Entry]
+Type=Application
+Encoding=UTF-8
+Name=ARDOUR_SCRIPT
+Comment=executes the ardour shell script
+Exec=/path/to/shell/script/ardour_console.sh
+Icon=$ARDOUR/gtk2_ardour/splash.png
+Terminal=false
+```
