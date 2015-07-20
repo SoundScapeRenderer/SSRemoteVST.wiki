@@ -13,7 +13,7 @@ cd ardour
 ./waf configure
 ```
 
-After solving the dependencies you, Ardour is ready to build:
+After resolving the dependencies, Ardour is ready to build:
 
 ```bash
 ./waf
