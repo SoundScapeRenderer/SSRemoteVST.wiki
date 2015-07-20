@@ -37,11 +37,11 @@ To add the VST to Ardour you have to create some folders and add symbolic links 
 ```bash
 sudo mkdir /usr/lib/lxvst
 cd /usr/lib/lxvst
-ln -s /path/to/vst.so vst.so
+sudo ln -s /path/to/vst.so vst.so
 
 sudo mkdir /usr/local/lib/lxvst
 cd /usr/local/lib/lxvst
-ln -s /path/to/vst.so vst.so
+sudo ln -s /path/to/vst.so vst.so
 
 export LXVST_PATH=/usr/local/lib/lxvst
 ```
