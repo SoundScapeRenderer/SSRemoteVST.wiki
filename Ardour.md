@@ -67,7 +67,7 @@ To start Ardour in a separate console you may first export the following environ
 export ARDOUR=/path/to/ardour_folder
 ```
 
-#### Shell Script
+#### Shell Scripts
 
 Now the following script should execute Ardour in a new console (I chose ```gnome-terminal``` to be the executing terminal, feel free to choose another):
 
@@ -77,6 +77,15 @@ Now the following script should execute Ardour in a new console (I chose ```gnom
 # starts ardour in a new gnome-terminal
 gnome-terminal -e $ARDOUR/gtk2_ardour/./ardev
 ```
+To just execute Ardour use the following script:
+
+```bash
+#!/bin/sh
+
+# starts ardour
+exec $ARDOUR/gtk2_ardour/./ardev
+```
+
 
 #### Desktop Entry
 
